@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Electricity Saving Advisor ⚡</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>⚡ Smart Electricity Saving Advisor</h1>
+        <p class="subtitle">Get personalized tips to reduce your power usage and save money 💰</p>
+
+        <form action="/result" method="POST" class="card">
+            <label>💡 Type of bulbs used</label>
+            <select name="bulbs" required>
+                <option value="led">LED</option>
+                <option value="incandescent">Incandescent</option>
+            </select>
+
+            <label>❄️ Average AC usage (hours/day)</label>
+            <input type="number" name="ac_hours" min="0" required placeholder="e.g. 6">
+
+            <label>🔌 Devices left on standby?</label>
+            <select name="standby" required>
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+
+            <label>🚿 Geyser usage (minutes/day)</label>
+            <input type="number" name="geyser" min="0" required placeholder="e.g. 20">
+
+            <button type="submit">Get My Energy Advice</button>
+        </form>
+    </div>
+
+    <footer>Made with 💚 by Durva</footer>
+</body>
+</html>
